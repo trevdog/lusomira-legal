@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Player Rules — Lusomira: Sky War</title>
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --card: #fffdf9;
+      --ink: #1c1a17;
+      --muted: #5c574f;
+      --line: #d9d2c8;
+      --accent: #3d2b66;
+      --link: #2a4d8f;
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 18px; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.25rem 1.15rem 3.5rem;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 1.1rem;
+      margin-bottom: 1.4rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1rem;
+      margin: 0 0 1rem;
+      font-size: 0.92rem;
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover, nav a:focus { text-decoration: underline; }
+    nav a[aria-current="page"] { color: var(--accent); font-weight: 650; text-decoration: none; }
+    p.kicker {
+      margin: 0 0 0.35rem;
+      color: var(--accent);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: 650;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.7rem;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin: 2rem 0 0.65rem;
+      font-size: 1.15rem;
+      line-height: 1.3;
+    }
+    h3 {
+      margin: 1.25rem 0 0.4rem;
+      font-size: 1rem;
+    }
+    p, li { margin: 0 0 0.8rem; }
+    ul, ol { padding-left: 1.2rem; }
+    a { color: var(--link); }
+    a:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 1rem;
+      font-size: 0.92rem;
+      background: var(--card);
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 0.55rem 0.65rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #efeae3; font-weight: 650; }
+    .callout {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      margin: 0 0 1.1rem;
+    }
+    .callout p { margin: 0; }
+    .cards {
+      display: grid;
+      gap: 0.85rem;
+      margin: 1.2rem 0 1.5rem;
+    }
+    .card {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      text-decoration: none;
+      color: inherit;
+    }
+    .card:hover, .card:focus {
+      border-color: var(--accent);
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .card h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1.15rem;
+      color: var(--link);
+    }
+    .card p { margin: 0; color: var(--muted); }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    code { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace; font-size: 0.88em; }
+    @media (max-width: 480px) {
+      html { font-size: 17px; }
+      table { display: block; overflow-x: auto; }
+    }
+    @media print {
+      body { background: #fff; }
+      a { color: inherit; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="player-rules.html" aria-current="page">Player Rules</a>
+    </nav>
+    <header>
+      <p class="kicker">LTDGen Enterprises LLC</p>
+      <h1>Player Rules</h1>
+      <p class="meta">Lusomira: Sky War<br>Updated December 2, 2026</p>
+    </header>
+
+    <p>These are the player rules for Lusomira: Sky War. This game is intended for players 13 and older. For privacy questions, see the <a href="privacy.html">Privacy Policy</a> or email <a href="mailto:sales@ltdgen.com">sales@ltdgen.com</a>.</p>
+
+    <div class="callout">
+      <p><strong>Public leaderboards.</strong> Player display names and scores on the online leaderboards are publicly readable. Your name is shown as Name#1234 next to your scores, and any player can see them.</p>
+    </div>
+
+    <h2>Code of Conduct</h2>
+    <p>Play fairly and treat other players with respect.</p>
+    <ul>
+      <li>Do not use hateful, sexual, threatening, or otherwise offensive names or messages.</li>
+      <li>Do not cheat, use modified clients, or try to post impossible scores.</li>
+      <li>Do not harass, impersonate, or grief other players.</li>
+      <li>Hosts may kick a player from a lobby. A kicked player cannot rejoin that lobby until it closes.</li>
+      <li>Use the report tool in good faith, only about real problems. Reports and every other identity action (leaderboards, kicks, and bans) go by account ID, not by the text of a display name.</li>
+      <li>These rules apply to online play and to local Wi-Fi co-op.</li>
+    </ul>
+    <p>If you break these rules, we may remove you from a lobby, hide or reset scores, or sanction the account, including a permanent ban of that account.</p>
+
+    <h2>Name rules</h2>
+    <p>You choose a display name. Other players see it as <code>Name#1234</code>. The number is a short tag from your account ID. It is for display only and does not make a name unique across the whole game.</p>
+    <ul>
+      <li>Names are filtered. Lookalike characters (for example 0 and O, or 1, l, and i) are treated as the same, and case does not matter.</li>
+      <li>If an offensive name slips through the filter, that name and the account using it are <strong>permanently banned</strong> when we find them.</li>
+      <li>We ban the account, not your phone or you as a person. A device-only account is stored in the app’s data, so uninstalling the game creates a new account.</li>
+      <li><strong>Link an account to keep your name and scores.</strong> Linked accounts may also be subject to stronger enforcement.</li>
+      <li>Do not try to evade the filter with spacing, punctuation, or lookalike characters.</li>
+      <li>Player display names and scores on the online leaderboards are publicly readable.</li>
+    </ul>
+
+    <h2>When you pick a name</h2>
+    <p>Your name is shown to other players as Name#1234, including on the public online leaderboards. Offensive names, and the account using them, are permanently banned if we find them. Link an account to keep your name and scores.</p>
+
+    <footer>
+      LTDGen Enterprises LLC, Indiana, USA<br>
+      <a href="mailto:sales@ltdgen.com">sales@ltdgen.com</a><br>
+      <a href="privacy.html">Privacy Policy</a> · <a href="https://trevdog.github.io/lusomira-legal/">Legal site home</a>
+    </footer>
+  </main>
+</body>
+</html>
