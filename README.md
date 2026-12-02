@@ -1,1 +1,0 @@
-# lusomira-legal
